@@ -1,0 +1,19 @@
+# Stellaris — robots.txt
+# Permitir el rastreo completo del sitio
+User-agent: *
+Allow: /
+
+# Rastreadores de IA / motores generativos (visibilidad en AI Overviews, ChatGPT, etc.)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.stellaris.com.co/sitemap.xml

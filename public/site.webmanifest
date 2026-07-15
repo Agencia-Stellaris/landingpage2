@@ -1,0 +1,16 @@
+{
+  "name": "Stellaris — Estrategia digital 360°",
+  "short_name": "Stellaris",
+  "description": "Estrategia digital 360° que convierte tu inversión en clientes. Diagnóstico gratuito.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05050e",
+  "theme_color": "#05050e",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "183x183",
+      "type": "image/png"
+    }
+  ]
+}

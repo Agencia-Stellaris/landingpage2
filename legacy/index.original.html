@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Stellaris — Estrategia digital 360° que convierte | Diagnóstico gratuito</title>
+<meta name="description" content="Diseño, pauta, landing conectada a tu CRM, piezas, publicación, seguimiento y reportes. Una estrategia digital 360° que convierte tu inversión en clientes. Solicita tu diagnóstico gratuito." />
+<meta property="og:title" content="Stellaris — Estrategia digital 360° que convierte" />
+<meta property="og:description" content="Deja de pautar a ciegas. Una estrategia digital completa que convierte tu inversión en clientes reales." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="https://www.stellaris.com.co/assets/stellaris_Isologo-BB7jbmxX.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   STELLARIS — Landing de campaña 360°
+   Tokens de marca
+   ============================================================ */
+:root{
+  --void:#05050e;
+  --aubergine:#120a1c;
+  --panel:#0b0b17;
+  --panel-2:#100a1f;
+  --card:#0e0b1a;
+  --line:rgba(255,255,255,.07);
+  --line-strong:rgba(255,255,255,.14);
+  --pink:#f0417e;
+  --magenta:#e6337b;
+  --purple:#a24bf0;
+  --violet:#7c3aed;
+  --grad:linear-gradient(120deg,#f0417e 0%,#c93bb0 45%,#a24bf0 100%);
+  --grad-soft:linear-gradient(120deg,rgba(240,65,126,.16),rgba(162,75,240,.16));
+  --white:#ffffff;
+  --text:#ece9f6;
+  --muted:#a7a2c4;
+  --muted-2:#7d799a;
+  --ok:#34d399;
+  --err:#fb7185;
+  --shadow:0 30px 80px -30px rgba(162,75,240,.45);
+  --radius:20px;
+  --maxw:1180px;
+  --ff-display:'Sora',system-ui,sans-serif;
+  --ff-body:'Inter',system-ui,sans-serif;
+  --ff-mono:'Space Mono','Sora',monospace;
+  --ff-logo:'Space Grotesk','Sora',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--void);color:var(--text);
+  font-family:var(--ff-body);font-size:17px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+h1,h2,h3,h4{font-family:var(--ff-display);font-weight:700;line-height:1.05;letter-spacing:-.02em;margin:0}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mono{font-family:var(--ff-mono)}
+
+/* Fondo de estrellas */
+#starfield{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.aura{position:fixed;z-index:0;pointer-events:none;filter:blur(90px);opacity:.55}
+.aura.a1{top:-120px;left:-80px;width:520px;height:520px;background:radial-gradient(circle,rgba(240,65,126,.42),transparent 68%)}
+.aura.a2{top:280px;right:-140px;width:560px;height:560px;background:radial-gradient(circle,rgba(162,75,240,.38),transparent 68%)}
+.aura.a3{bottom:-160px;left:30%;width:600px;height:600px;background:radial-gradient(circle,rgba(124,58,237,.28),transparent 70%)}
+main,header,footer{position:relative;z-index:2}
+
+/* Barra de progreso de scroll */
+#scrollbar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:60;box-shadow:0 0 12px rgba(240,65,126,.7)}
+
+/* NAV */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,backdrop-filter .3s,border-color .3s;border-bottom:1px solid transparent}
+header.scrolled{background:rgba(8,6,16,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--ff-display);font-weight:700;font-size:23px}
+.brand img{width:30px;height:30px}
+.brand span{font-family:var(--ff-logo);font-weight:600;letter-spacing:-.01em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;background:var(--grad);color:#fff;font-family:var(--ff-display);font-weight:600;font-size:15px;box-shadow:0 10px 30px -8px rgba(240,65,126,.6);transition:transform .18s,box-shadow .18s}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 16px 40px -8px rgba(240,65,126,.8)}
+
+
+/* Eyebrow / kicker */
+.kicker{display:inline-flex;align-items:center;gap:9px;font-family:var(--ff-mono);font-size:12.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--pink);padding:8px 16px;border:1px solid rgba(240,65,126,.35);border-radius:999px;background:rgba(240,65,126,.06)}
+.kicker .dot{width:6px;height:6px;border-radius:50%;background:var(--pink);box-shadow:0 0 10px var(--pink)}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;padding:150px 0 64px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.4vw,4.6rem);font-weight:800;margin:26px 0 22px}
+.hero .lead{font-size:clamp(1.05rem,1.5vw,1.25rem);color:var(--muted);max-width:560px}
+.hero-actions{display:flex;gap:16px;margin-top:38px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 30px;border-radius:999px;font-family:var(--ff-display);font-weight:600;font-size:16px;cursor:pointer;border:0;transition:transform .18s,box-shadow .18s,background .2s}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 16px 44px -12px rgba(240,65,126,.7)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 22px 60px -12px rgba(240,65,126,.9)}
+.btn-ghost{background:rgba(255,255,255,.04);color:#fff;border:1px solid var(--line-strong)}
+.btn-ghost:hover{background:rgba(255,255,255,.09);transform:translateY(-3px)}
+.hero-trust{display:flex;align-items:center;gap:22px;margin-top:42px;flex-wrap:wrap;color:var(--muted-2);font-size:13px}
+.hero-trust .tt{display:flex;align-items:center;gap:8px}
+.hero-trust svg{width:16px;height:16px;stroke:var(--purple)}
+
+/* Radar 360 signature */
+.radar{position:relative;width:100%;aspect-ratio:1;max-width:440px;margin:0 auto}
+.radar-ring{position:absolute;inset:0;border-radius:50%;border:1px solid var(--line);}
+.radar-ring.r2{inset:14%}
+.radar-ring.r3{inset:30%}
+.radar-ring.r4{inset:46%}
+.radar-sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(240,65,126,.0) 0deg,rgba(240,65,126,.0) 300deg,rgba(240,65,126,.30) 355deg,rgba(162,75,240,.45) 360deg);animation:spin 5.5s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.radar-core{position:absolute;inset:46%;border-radius:50%;background:var(--grad);box-shadow:0 0 40px rgba(240,65,126,.6);display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-weight:800;font-size:clamp(.7rem,1.6vw,.95rem);color:#fff;text-align:center}
+.radar .chip{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;display:flex;align-items:center;gap:7px;font-family:var(--ff-mono);font-size:11px;letter-spacing:.04em;color:var(--text);background:rgba(14,11,26,.92);border:1px solid var(--line-strong);padding:6px 12px 6px 10px;border-radius:999px;backdrop-filter:blur(6px);box-shadow:0 6px 18px rgba(0,0,0,.35);animation:floaty 4s ease-in-out infinite;z-index:3}
+.radar .chip::before{content:"";flex:0 0 auto;width:9px;height:9px;border-radius:50%;background:var(--grad);box-shadow:0 0 10px var(--pink)}
+@keyframes floaty{0%,100%{transform:translate(-50%,-50%) translateY(0)}50%{transform:translate(-50%,-50%) translateY(-5px)}}
+
+/* SECCIONES */
+section{padding:74px 0;position:relative}
+.sec-head{max-width:760px;margin:0 auto 44px;text-align:center}
+.sec-head h2{font-size:clamp(2rem,3.6vw,3.1rem);margin:20px 0 16px}
+.sec-head p{color:var(--muted);font-size:1.08rem}
+
+/* Costo de no actuar (loss aversion) */
+.cost{background:linear-gradient(180deg,var(--void),var(--aubergine) 60%,var(--void))}
+.cost-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cost-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;position:relative;overflow:hidden}
+.cost-card::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:var(--grad);opacity:.7}
+.cost-card .num{font-family:var(--ff-mono);font-size:2.6rem;font-weight:700;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cost-card h4{font-size:1.15rem;margin:12px 0 8px}
+.cost-card p{color:var(--muted);font-size:.96rem}
+
+/* Sistema 360 */
+.pipe-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px}
+.pipe{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 22px;transition:transform .25s,border-color .25s,background .25s}
+.pipe:hover{transform:translateY(-6px);border-color:rgba(240,65,126,.4);background:var(--panel-2)}
+.pipe .st{font-family:var(--ff-mono);font-size:12px;color:var(--pink);letter-spacing:.12em}
+.pipe .ico{width:46px;height:46px;border-radius:12px;background:var(--grad-soft);border:1px solid var(--line-strong);display:flex;align-items:center;justify-content:center;margin:14px 0 16px}
+.pipe .ico svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.7}
+.pipe h4{font-size:1.08rem;margin-bottom:8px}
+.pipe p{color:var(--muted);font-size:.92rem;line-height:1.55}
+
+/* Autoridad / por qué elegirnos */
+.why{background:linear-gradient(180deg,var(--void),var(--panel) 50%,var(--void))}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.why-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px}
+.why-card .badge{font-family:var(--ff-mono);font-size:12px;color:var(--purple);letter-spacing:.1em;text-transform:uppercase}
+.why-card h4{font-size:1.2rem;margin:14px 0 10px}
+.why-card p{color:var(--muted);font-size:.96rem}
+.why-cta{display:flex;justify-content:center;margin-top:46px}
+.certs{display:flex;align-items:center;justify-content:center;gap:34px;flex-wrap:wrap;margin-top:52px;opacity:.9}
+.certs .c{font-family:var(--ff-display);font-weight:600;color:var(--muted);font-size:1.05rem;display:flex;align-items:center;gap:9px}
+.certs .c b{color:#fff}
+.certs .c::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--grad)}
+
+/* Métricas / social proof */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:60px}
+.stat{text-align:center;padding:28px 16px;border:1px solid var(--line);border-radius:16px;background:rgba(14,11,26,.5)}
+.stat .v{font-family:var(--ff-display);font-weight:800;font-size:2.4rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat .l{color:var(--muted);font-size:.9rem;margin-top:6px}
+
+/* Proceso */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;margin-top:20px}
+.step{padding:0 22px;position:relative}
+.step:not(:last-child)::after{content:"";position:absolute;top:26px;right:-2px;width:4px;height:4px;border-radius:50%;background:var(--muted-2)}
+.step .n{width:54px;height:54px;border-radius:14px;background:var(--grad-soft);border:1px solid var(--line-strong);display:flex;align-items:center;justify-content:center;font-family:var(--ff-mono);font-weight:700;color:#fff;font-size:1.1rem;margin-bottom:18px}
+.step h4{font-size:1.15rem;margin-bottom:10px}
+.step p{color:var(--muted);font-size:.94rem}
+
+/* FORM */
+.form-sec{background:radial-gradient(120% 90% at 50% 0%,var(--aubergine),var(--void) 70%)}
+.form-shell{display:grid;grid-template-columns:.92fr 1.08fr;gap:48px;align-items:start;background:linear-gradient(180deg,rgba(20,14,32,.85),rgba(11,11,23,.9));border:1px solid var(--line-strong);border-radius:28px;padding:46px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.form-shell::before{content:"";position:absolute;top:-2px;left:-2px;right:-2px;height:4px;background:var(--grad)}
+.form-left h2{font-size:clamp(1.9rem,3vw,2.6rem);margin:18px 0 16px}
+.form-left p{color:var(--muted);margin-bottom:26px}
+.checklist{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px}
+.checklist li{display:flex;gap:12px;align-items:flex-start;color:var(--text);font-size:.97rem}
+.checklist svg{width:22px;height:22px;flex:0 0 22px;stroke:var(--ok);fill:none;stroke-width:2;margin-top:1px}
+.reassure{margin-top:28px;padding:16px 18px;border:1px dashed var(--line-strong);border-radius:14px;color:var(--muted);font-size:.88rem;display:flex;gap:10px;align-items:center}
+.reassure svg{width:18px;height:18px;stroke:var(--purple);flex:0 0 18px}
+
+.progress{height:6px;background:rgba(255,255,255,.07);border-radius:99px;overflow:hidden;margin-bottom:26px}
+.progress > i{display:block;height:100%;width:14%;background:var(--grad);transition:width .4s ease;box-shadow:0 0 10px rgba(240,65,126,.6)}
+.field{margin-bottom:18px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:13.5px;font-family:var(--ff-display);font-weight:500;color:var(--text);margin-bottom:8px}
+label .opt{color:var(--muted-2);font-weight:400}
+label .req{color:var(--pink)}
+input,select,textarea{width:100%;background:rgba(255,255,255,.035);border:1px solid var(--line-strong);border-radius:12px;padding:14px 15px;color:#fff;font-family:var(--ff-body);font-size:15px;transition:border-color .2s,box-shadow .2s,background .2s}
+input::placeholder,textarea::placeholder{color:var(--muted-2)}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--pink);box-shadow:0 0 0 3px rgba(240,65,126,.18);background:rgba(255,255,255,.06)}
+textarea{resize:vertical;min-height:92px}
+select{appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23a7a2c4' stroke-width='2'><polyline points='6 9 12 15 18 9'/></svg>");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
+.phone-row{display:grid;grid-template-columns:132px 1fr;gap:12px}
+.err-msg{color:var(--err);font-size:12.5px;margin-top:6px;display:none}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:var(--err);box-shadow:0 0 0 3px rgba(251,113,133,.15)}
+.field.invalid .err-msg{display:block}
+.consent{display:flex;gap:12px;align-items:flex-start;margin:8px 0 22px;font-size:14px;color:var(--muted)}
+.consent input{width:20px;height:20px;flex:0 0 20px;accent-color:var(--pink);margin-top:2px;cursor:pointer}
+.consent a{color:var(--pink);text-decoration:underline;text-underline-offset:2px}
+.submit{width:100%;justify-content:center;font-size:17px;padding:18px}
+.submit:disabled{opacity:.55;cursor:not-allowed;transform:none;box-shadow:none}
+.form-note{text-align:center;color:var(--muted-2);font-size:12px;margin-top:14px}
+.spinner{width:18px;height:18px;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;display:none}
+.loading .spinner{display:inline-block}
+.loading .submit-label{opacity:.75}
+
+/* Éxito */
+.success{display:none;text-align:center;padding:40px 10px}
+.success.show{display:block;animation:pop .5s ease}
+@keyframes pop{from{transform:scale(.9);opacity:0}to{transform:scale(1);opacity:1}}
+.success .check{width:84px;height:84px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;margin:0 auto 22px;box-shadow:0 0 50px rgba(240,65,126,.55)}
+.success .check svg{width:42px;height:42px;stroke:#fff;stroke-width:3;fill:none}
+.success h3{font-size:1.8rem;margin-bottom:12px}
+.success p{color:var(--muted);max-width:440px;margin:0 auto}
+
+/* FOOTER */
+footer{border-top:1px solid var(--line);padding:64px 0 30px;background:var(--void)}
+.foot{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:40px}
+.foot-brand{max-width:330px}
+.foot-brand .brand{font-size:22px;margin-bottom:18px}
+.foot-brand p{color:var(--muted);font-size:14px;line-height:1.7}
+.foot-social{display:flex;gap:12px;margin-top:22px}
+.foot-social a{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--line);color:var(--muted);transition:.2s ease}
+.foot-social a:hover{color:#fff;border-color:var(--line-strong);transform:translateY(-2px)}
+.foot-social svg{width:18px;height:18px}
+.foot-col h5{font-family:var(--ff-display);font-size:15px;font-weight:600;color:#fff;margin-bottom:18px}
+.foot-col a{display:block;color:var(--muted);font-size:14px;margin-bottom:13px;transition:color .15s ease}
+.foot-col a:hover{color:#fff}
+.foot-legal{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--muted-2);font-size:13px}
+
+/* Reveal on scroll */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}.reveal.d4{transition-delay:.32s}
+
+/* Responsive */
+@media(max-width:960px){
+  section{padding:60px 0}
+  .hero{padding:130px 0 52px}
+  .sec-head{margin-bottom:36px}
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .radar{max-width:360px}
+  .cost-grid,.why-grid{grid-template-columns:1fr}
+  .pipe-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:1fr 1fr;gap:34px 0}
+  .form-shell{grid-template-columns:1fr;padding:32px 24px}
+  .foot{grid-template-columns:1fr 1fr;gap:36px 24px}
+  .foot-brand{grid-column:1/-1;max-width:none}
+}
+@media(max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  .nav-cta{display:none}
+  .radar{max-width:300px}
+  .radar .chip{font-size:10px;padding:5px 10px 5px 9px}
+  .pipe-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+  .row2,.phone-row{grid-template-columns:1fr}
+  .phone-row .indicativo{max-width:100%}
+  section{padding:48px 0}
+  .sec-head{margin-bottom:30px}
+  .hero{padding:110px 0 44px}
+  .why-cta{margin-top:34px}
+  .foot{grid-template-columns:1fr;gap:34px}
+  .foot-brand{grid-column:auto}
+  .foot-legal{justify-content:flex-start;flex-direction:column;gap:8px}
+}
+@media(max-width:380px){
+  .radar{max-width:260px}
+  .radar .chip{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1792530602187625');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1792530602187625&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+{{ standard_header_includes }}
+</head>
+<body>
+<canvas id="starfield"></canvas>
+<div class="aura a1"></div><div class="aura a2"></div><div class="aura a3"></div>
+<div id="scrollbar"></div>
+
+<!-- NAV -->
+<header id="header">
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <img src="https://www.stellaris.com.co/assets/stellaris_Isologo-BB7jbmxX.png" alt="Stellaris" />
+      <span>stellaris</span>
+    </a>
+    <a class="nav-cta" href="#diagnostico">Quiero más información</a>
+  </div>
+</header>
+
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 class="reveal d1">Deja de conseguir clientes a ciegas.<br><span class="grad-text">Empieza a obtener leads con estrategia.</span></h1>
+        <p class="lead reveal d2">Mientras tu competencia le habla a tus clientes, tú deberías tener un sistema automatizado y completo para que lleguen a ti. En Stellaris diseñamos, conectamos y medimos toda tu estrategia digital —de la pauta al cierre— para convertir tu presupuesto en clientes reales.</p>
+        <div class="hero-actions reveal d3">
+          <a class="btn btn-primary" href="#diagnostico">Contacta a un experto →</a>
+          <a class="btn btn-ghost" href="#sistema">Ver cómo funciona</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal d2">
+        <div class="radar" id="radar">
+          <div class="radar-ring r1"></div><div class="radar-ring r2"></div>
+          <div class="radar-ring r3"></div><div class="radar-ring r4"></div>
+          <div class="radar-sweep"></div>
+          <div class="radar-core">ESTRATEGIA<br>OMNICANAL</div>
+          <!-- nodos generados por JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SISTEMA 360 -->
+  <section id="sistema">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>No vendemos servicios sueltos.<br><span class="grad-text">Diseñamos un sistema que convierte.</span></h2>
+        <p>Cada pieza conectada a la siguiente. Del primer clic al cierre, con todo trabajando como un ecosistema unificado.</p>
+      </div>
+      <div class="pipe-grid">
+        <div class="pipe reveal d1"><div class="st">01 · Estrategia</div><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M6 6l2 2m8 8l2 2M6 18l2-2m8-8l2-2"/><circle cx="12" cy="12" r="3.2"/></svg></div><h4>Diseño de la campaña</h4><p>Definimos objetivos, mensaje y audiencia. Sin un diagnóstico real, no hay estrategia.</p></div>
+        <div class="pipe reveal d2"><div class="st">02 · Canales</div><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V10m6 10V4m6 16v-7m6 7V8" stroke-linecap="round"/></svg></div><h4>Análisis de canales</h4><p>Priorizamos dónde está tu cliente: Meta, TikTok, LinkedIn, WhatsApp o email. Nada al azar.</p></div>
+        <div class="pipe reveal d3"><div class="st">03 · Web + CRM</div><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M3 9h18M8 21h8" stroke-linecap="round"/></svg></div><h4>Landing conectada a tu CRM</h4><p>Una landing de alta conversión que captura y envía cada dato directo a tu CRM u hoja de datos.</p></div>
+        <div class="pipe reveal d4"><div class="st">04 · Creatividad</div><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 19l7-7-4-4-7 7-3 3 3 1z" stroke-linejoin="round"/><path d="M14 6l4 4" /></svg></div><h4>Diseño de piezas</h4><p>Creativos y textos persuasivos, con principios de neuromarketing y la identidad de tu marca.</p></div>
+        <div class="pipe reveal d1"><div class="st">05 · Activación</div><div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6z" stroke-linejoin="round"/></svg></div><h4>Publicación y pauta</h4><p>Lanzamos con supervisión técnica completa para un arranque sin fricciones ni presupuesto desperdiciado.</p></div>
+        <div class="pipe reveal d2"><div class="st">06 · Datos</div><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3" stroke-linecap="round"/></svg></div><h4>Seguimiento en vivo</h4><p>Monitoreamos rendimiento en tiempo real y optimizamos continuamente para maximizar el ROI.</p></div>
+        <div class="pipe reveal d3"><div class="st">07 · Claridad</div><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 16v-4m4 4V8m4 8v-6" stroke-linecap="round"/></svg></div><h4>Reportes que conextan historias</h4><p>Métricas claras y transparentes. Si no se mide, no existe. Tú decides con datos, no con suposiciones.</p></div>
+        <div class="pipe reveal d4"><div class="st">08 · Crecimiento</div><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 3h4v4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h4>Escalamos lo que funciona</h4><p>Doblamos la inversión donde hay retorno y cortamos lo que no vende. Crecimiento sostenible.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ ELEGIRNOS (autoridad + social proof) -->
+  <section class="why" id="nosotros">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker"><span class="dot"></span>¿Por qué Stellaris?</span>
+        <h2>El mercado está lleno de agencias que prometen.<br><span class="grad-text">Nosotros lo demostramos.</span></h2>
+        <p>No todos los especialistas son iguales. Los nuestros están entre los mejores de cada disciplina.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal d1"><span class="badge">01 · Diagnóstico real</span><h4>No asumimos. Analizamos.</h4><p>Antes de cualquier acción hacemos un diagnóstico profundo de tu negocio, tu competencia y tu audiencia. Construimos sobre datos, no sobre suposiciones.</p></div>
+        <div class="why-card reveal d2"><span class="badge">02 · Especialistas de élite</span><h4>Los mejores en cada disciplina.</h4><p>Equipo con certificaciones de Google, Meta y HubSpot. No somos comunes: somos expertos enfocados en un solo objetivo, el tuyo.</p></div>
+        <div class="why-card reveal d3"><span class="badge">03 · Aliados, no proveedores</span><h4>Tu crecimiento es la prioridad.</h4><p>No gestionamos cuentas: construimos relaciones. Trabajamos como una extensión estratégica de tu equipo, alineados a tus objetivos comerciales.</p></div>
+      </div>
+      <div class="why-cta reveal">
+        <a class="btn btn-primary" href="#diagnostico">Contacta a un experto →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section id="proceso">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker"><span class="dot"></span>¿Cómo trabajamos?</span>
+        <h2>Un proceso probado, <span class="grad-text">nunca improvisado</span></h2>
+        <p>Del diagnóstico a la ejecución, cada paso tiene un propósito claro para maximizar resultados y minimizar riesgos.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal d1"><div class="n">01</div><h4>Diagnóstico</h4><p>Analizamos tu negocio, audiencia, competencia y presencia digital actual.</p></div>
+        <div class="step reveal d2"><div class="n">02</div><h4>Estrategia</h4><p>Plan personalizado con objetivos medibles, canales priorizados y KPIs definidos.</p></div>
+        <div class="step reveal d3"><div class="n">03</div><h4>Ejecución</h4><p>Activamos campañas y landing con supervisión técnica completa, sin fricciones.</p></div>
+        <div class="step reveal d4"><div class="n">04</div><h4>Optimización</h4><p>Datos en tiempo real, mejora continua y maximización del ROI.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO -->
+  <section class="form-sec" id="diagnostico">
+    <div class="wrap">
+      <div class="form-shell reveal">
+        <div class="form-left">
+          <span class="kicker"><span class="dot"></span>¡Contáctanos!</span>
+          <h2>Descubre el potencial oculto de tu marca con nosotros</h2>
+          <p>Déjanos tus datos y un estratega del equipo te contactará. Recibirás un diagnóstico con oportunidades concretas para convertir tu inversión en clientes.</p>
+          <ul class="checklist">
+            <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Diagnóstico de tu situación digital, sin costo.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Oportunidades priorizadas por impacto.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Propuesta de estrategia a tu medida.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Sin compromisos ni letras pequeñas.</li>
+          </ul>
+          <div class="reassure">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linejoin="round"/></svg>
+            Tus datos están protegidos y solo se usan para contactarte respecto a tu interés.
+          </div>
+          <br/>
+          <p><b>¡Recuerda!</b> Stellaris es un grupo de profesionales que laboramos de manera <b>freelace</b>. Esto te ayudará a conocer nuestro esquema de trabajo.</p>
+        </div>
+
+        <div class="form-right">
+          <!-- Formulario -->
+          <form id="leadForm" novalidate>
+            <div class="progress"><i id="progressBar"></i></div>
+
+            <div class="row2">
+              <div class="field">
+                <label>Nombres <span class="req">*</span></label>
+                <input type="text" name="nombres" autocomplete="given-name" placeholder="Tu nombre" required />
+                <div class="err-msg">Ingresa tus nombres.</div>
+              </div>
+              <div class="field">
+                <label>Apellidos <span class="req">*</span></label>
+                <input type="text" name="apellidos" autocomplete="family-name" placeholder="Tus apellidos" required />
+                <div class="err-msg">Ingresa tus apellidos.</div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Correo corporativo <span class="req">*</span></label>
+              <input type="email" name="correo" autocomplete="email" placeholder="nombre@empresa.com" required />
+              <div class="err-msg">Ingresa un correo válido.</div>
+            </div>
+
+            <div class="field">
+              <label>Teléfono / WhatsApp <span class="req">*</span></label>
+              <div class="phone-row">
+                <select name="indicativo" class="indicativo" required aria-label="Indicativo de país"></select>
+                <input type="tel" name="telefono" autocomplete="tel" inputmode="numeric" placeholder="300 000 0000" required />
+              </div>
+              <div class="err-msg">Ingresa un número de teléfono válido.</div>
+            </div>
+
+            <div class="row2">
+              <div class="field">
+                <label>Cargo <span class="req">*</span></label>
+                <input type="text" name="cargo" autocomplete="organization-title" placeholder="Ej. Gerente de Marketing" required />
+                <div class="err-msg">Indícanos tu cargo.</div>
+              </div>
+              <div class="field">
+                <label>Empresa <span class="req">*</span></label>
+                <input type="text" name="empresa" autocomplete="organization" placeholder="Nombre de tu empresa" required />
+                <div class="err-msg">Indícanos tu empresa.</div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>¿Qué te gustaría lograr? <span class="opt">(opcional)</span></label>
+              <textarea name="interes" placeholder="Cuéntanos brevemente tu objetivo: más leads, escalar pauta, conectar tu CRM, lanzar una campaña…"></textarea>
+            </div>
+
+            <div class="consent">
+              <input type="checkbox" name="politica" id="politica" required />
+              <label for="politica" style="margin:0;font-weight:400;color:var(--muted)">Acepto la <a href="https://www.stellaris.com.co/politica-de-privacidad" target="_blank" rel="noopener">política de tratamiento de datos</a> y autorizo ser contactado por Stellaris. <span class="req">*</span></label>
+            </div>
+
+            <button type="submit" class="btn btn-primary submit" id="submitBtn" disabled>
+              <span class="spinner"></span>
+              <span class="submit-label">Enviar información →</span>
+            </button>
+            <p class="form-note">Respuesta en menos de 24 horas hábiles.</p>
+          </form>
+
+          <!-- Estado de éxito -->
+          <div class="success" id="success">
+            <div class="check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3 class="grad-text">¡Muchas gracias por dejarnos tus datos! 🚀</h3>
+            <p>¿Sabes?, <b id="successName">tu solicitud está en proceso</b>. Un estratega de Stellaris revisará tu caso y te contactará muy pronto para que conversemos juntos sobre tus proyectos y metas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <a class="brand" href="#top"><img src="https://www.stellaris.com.co/assets/stellaris_Isologo-BB7jbmxX.png" alt="Stellaris" style="width:26px;height:26px" /><span>stellaris</span></a>
+        <p>Somos un equipo freelance de perfiles seniors, especializados en hacer crecer marcas en el entorno digital con estrategia, creatividad y resultados medibles.</p>
+        <div class="foot-social">
+          <!-- Reemplaza los href por tus perfiles reales -->
+          <a href="https://www.linkedin.com/company/agenciastellaris/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.001A2.5 2.5 0 014.98 3.5zM3 9h4v12H3zM9 9h3.8v1.64h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.3c0-1.26-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9z"/></svg></a>
+          <a href="https://www.instagram.com/agenciastellaris" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.facebook.com/agenciastellaris" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.3C16.6 2.2 15.6 2 14.5 2 12 2 10.3 3.5 10.3 6.4v2.1H8v3h2.3V21H14v-9.5h2.5l.4-3z"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>Servicios</h5>
+        <a href="https://www.stellaris.com.co/servicios/redes-sociales" target="_blank" rel="noopener">Redes Sociales</a>
+        <a href="https://www.stellaris.com.co/servicios/desarrollo-web" target="_blank" rel="noopener">Desarrollo Web</a>
+        <a href="https://www.stellaris.com.co/servicios/whatsapp-marketing" target="_blank" rel="noopener">WhatsApp Marketing</a>
+        <a href="https://www.stellaris.com.co/servicios/email-marketing" target="_blank" rel="noopener">Email Marketing</a>
+      </div>
+      <div class="foot-col">
+        <h5>Empresa</h5>
+        <a href="#top">Inicio</a>
+        <a href="https://www.stellaris.com.co" target="_blank" rel="noopener">Nosotros</a>
+        <a href="https://www.stellaris.com.co" target="_blank" rel="noopener">Contacto</a>
+      </div>
+      <div class="foot-col">
+        <h5>Legal</h5>
+        <a href="https://www.stellaris.com.co/politica-de-privacidad" target="_blank" rel="noopener">Política de privacidad</a>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <span>© 2026 Todos los derechos reservados</span>
+      <span>Hecho con ♥ en Colombia</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   STELLARIS — Lógica de campaña, tracking y envío a Sheets
+   ============================================================ */
+const CONFIG = {
+  /* Pega aquí la URL /exec de tu Google Apps Script (ver CONEXION-SETUP.md).
+     Si lo dejas vacío, la landing funciona en MODO DEMO: valida, muestra el
+     éxito y registra los datos en la consola sin enviarlos a ningún lado. */
+  ENDPOINT: "https://script.google.com/macros/s/AKfycbzrHfxczSEx0hS0feM-_QrOaMNaCxLxOl2IJv78QM006Wo76S8Je39SGIkUt1RdKKeaBA/exec",
+  DEMO_MODE: true,           // pásalo a false cuando ENDPOINT esté configurado
+  PRIVACY_URL: "https://www.stellaris.com.co/politica-de-privacidad"
+};
+CONFIG.DEMO_MODE = !CONFIG.ENDPOINT;
+
+/* ---------- Utilidades de tracking ---------- */
+const startTime = Date.now();
+let maxScroll = 0;
+
+function sessionId(){
+  let id = sessionStorage.getItem('st_sid');
+  if(!id){ id = 'st_'+Date.now().toString(36)+Math.random().toString(36).slice(2,8); sessionStorage.setItem('st_sid',id); }
+  return id;
+}
+function getUTMs(){
+  const p = new URLSearchParams(location.search);
+  const g = k => p.get(k) || '';
+  return {
+    utm_source:g('utm_source'), utm_medium:g('utm_medium'),
+    utm_campaign:g('utm_campaign'), utm_content:g('utm_content'), utm_term:g('utm_term')
+  };
+}
+function deviceInfo(){
+  const ua = navigator.userAgent;
+  const mobile = /Mobi|Android|iPhone|iPad/i.test(ua);
+  let browser = 'Otro';
+  if(/Edg/i.test(ua)) browser='Edge'; else if(/Chrome/i.test(ua)) browser='Chrome';
+  else if(/Firefox/i.test(ua)) browser='Firefox'; else if(/Safari/i.test(ua)) browser='Safari';
+  return {
+    dispositivo: mobile ? 'Móvil' : 'Escritorio',
+    navegador: browser,
+    idioma: navigator.language || '',
+    resolucion: window.screen.width + 'x' + window.screen.height
+  };
+}
+function dwellSeconds(){ return Math.round((Date.now()-startTime)/1000); }
+function fmtTime(s){ const m=Math.floor(s/60), r=s%60; return m+':'+String(r).padStart(2,'0'); }
+
+const BASE = () => ({
+  session_id: sessionId(),
+  referrer: document.referrer || 'directo',
+  landing_url: location.href,
+  ...getUTMs(), ...deviceInfo()
+});
+
+/* Enviar beacon (visita / salida). Usa sendBeacon para no bloquear la salida. */
+function sendBeacon(payload){
+  try{
+    if(CONFIG.DEMO_MODE || !CONFIG.ENDPOINT){ console.log('[Stellaris tracking · DEMO]', payload); return; }
+    const blob = new Blob([JSON.stringify(payload)], {type:'text/plain;charset=utf-8'});
+    navigator.sendBeacon(CONFIG.ENDPOINT, blob);
+  }catch(e){ console.warn('beacon error', e); }
+}
+
+/* Registrar visita al entrar */
+sendBeacon({ action:'visit', entrada_iso:new Date().toISOString(), ...BASE() });
+
+/* Registrar salida (dwell + scroll) al ocultar/cerrar la pestaña */
+let exitSent=false;
+function sendExit(){
+  if(exitSent) return; exitSent=true;
+  sendBeacon({ action:'exit', salida_iso:new Date().toISOString(),
+    tiempo_en_sitio_seg:dwellSeconds(), scroll_max_pct:maxScroll, ...BASE() });
+}
+document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='hidden') sendExit(); });
+window.addEventListener('pagehide', sendExit);
+
+/* ---------- Scroll: barra de progreso, franja urgencia, scroll depth ---------- */
+const scrollbar = document.getElementById('scrollbar');
+const header = document.getElementById('header');
+function onScroll(){
+  const st = window.scrollY;
+  const docH = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = docH>0 ? Math.min(100, Math.round((st/docH)*100)) : 0;
+  scrollbar.style.width = pct + '%';
+  if(pct>maxScroll) maxScroll = pct;
+  header.classList.toggle('scrolled', st>30);
+}
+window.addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+
+/* ---------- Starfield ---------- */
+(function(){
+  const c = document.getElementById('starfield'), x = c.getContext('2d');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let stars=[], w,h;
+  function resize(){ w=c.width=innerWidth; h=c.height=innerHeight; init(); }
+  function init(){
+    const n = Math.min(160, Math.floor(w*h/12000));
+    stars = Array.from({length:n},()=>({
+      x:Math.random()*w, y:Math.random()*h, r:Math.random()*1.4+.2,
+      a:Math.random()*.6+.2, s:Math.random()*.15+.02,
+      tw:Math.random()*.02+.004, ph:Math.random()*Math.PI*2
+    }));
+  }
+  function draw(t){
+    x.clearRect(0,0,w,h);
+    for(const st of stars){
+      st.y += st.s; if(st.y>h){ st.y=0; st.x=Math.random()*w; }
+      const alpha = st.a + Math.sin(t*st.tw+st.ph)*.25;
+      x.beginPath(); x.arc(st.x,st.y,st.r,0,7); 
+      x.fillStyle = 'rgba('+ (Math.random()<.15?'240,120,180':'220,215,240') +','+Math.max(0,alpha)+')';
+      x.fill();
+    }
+    requestAnimationFrame(draw);
+  }
+  resize(); window.addEventListener('resize',resize);
+  if(!reduce) requestAnimationFrame(draw);
+})();
+
+/* ---------- Radar 360: nodos ---------- */
+(function(){
+  const radar = document.getElementById('radar');
+  if(!radar) return;
+  const labels = ['Estrategia','Canales','Web + CRM','Diseño','Pauta','Seguimiento','Reportes','Escala'];
+  labels.forEach((lab,i)=>{
+    const ang = (i/labels.length)*Math.PI*2 - Math.PI/2;
+    const R = 42; // % del radio (dentro del disco para no recortar)
+    const nx = 50 + Math.cos(ang)*R, ny = 50 + Math.sin(ang)*R;
+    // Los chips se posicionan relativos al .radar (que sí tiene tamaño)
+    const chip = document.createElement('div'); chip.className='chip'; chip.textContent=lab;
+    chip.style.left = nx+'%'; chip.style.top = ny+'%';
+    chip.style.animationDelay = (i*0.4)+'s';
+    radar.appendChild(chip);
+  });
+})();
+
+/* ---------- Reveal on scroll ---------- */
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+},{threshold:.14, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ---------- Contadores ---------- */
+const counters = document.querySelectorAll('[data-count]');
+const cio = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(!e.isIntersecting) return;
+    const el=e.target, target=+el.dataset.count, suf=el.dataset.suffix||'';
+    let cur=0; const step=target/45;
+    const tick=()=>{ cur+=step; if(cur>=target){ el.textContent=(target>=1000?(target/1000).toFixed(target%1000?1:0)+'k':target)+suf; if(el.dataset.count==='2000') el.textContent='2'+suf; }
+      else{ el.textContent=Math.floor(cur)+suf; requestAnimationFrame(tick);} };
+    tick(); cio.unobserve(el);
+  });
+},{threshold:.5});
+counters.forEach(c=>cio.observe(c));
+
+/* ---------- Indicativos de país ---------- */
+const countries = [
+  {n:'Colombia',c:'+57',f:'🇨🇴'},{n:'México',c:'+52',f:'🇲🇽'},{n:'Estados Unidos',c:'+1',f:'🇺🇸'},
+  {n:'España',c:'+34',f:'🇪🇸'},{n:'Argentina',c:'+54',f:'🇦🇷'},{n:'Chile',c:'+56',f:'🇨🇱'},
+  {n:'Perú',c:'+51',f:'🇵🇪'},{n:'Ecuador',c:'+593',f:'🇪🇨'},{n:'Panamá',c:'+507',f:'🇵🇦'},
+  {n:'Costa Rica',c:'+506',f:'🇨🇷'},{n:'Guatemala',c:'+502',f:'🇬🇹'},{n:'Rep. Dominicana',c:'+1',f:'🇩🇴'},
+  {n:'Uruguay',c:'+598',f:'🇺🇾'},{n:'Paraguay',c:'+595',f:'🇵🇾'},{n:'Bolivia',c:'+591',f:'🇧🇴'},
+  {n:'Venezuela',c:'+58',f:'🇻🇪'},{n:'Honduras',c:'+504',f:'🇭🇳'},{n:'El Salvador',c:'+503',f:'🇸🇻'},
+  {n:'Nicaragua',c:'+505',f:'🇳🇮'},{n:'Brasil',c:'+55',f:'🇧🇷'}
+];
+const sel = document.querySelector('select[name="indicativo"]');
+countries.forEach((co,i)=>{
+  const o=document.createElement('option'); o.value=co.c; o.textContent=`${co.f} ${co.c}`;
+  o.dataset.name=co.n; if(i===0) o.selected=true; sel.appendChild(o);
+});
+
+/* ---------- Formulario: validación, progreso y envío ---------- */
+const form = document.getElementById('leadForm');
+const submitBtn = document.getElementById('submitBtn');
+const progressBar = document.getElementById('progressBar');
+const politica = document.getElementById('politica');
+const required = ['nombres','apellidos','correo','telefono','cargo','empresa'];
+
+function emailOK(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+function phoneOK(v){ return /^[0-9\s()-]{6,15}$/.test(v.trim()); }
+function fieldValid(name){
+  const el = form.elements[name]; const v=(el.value||'').trim();
+  if(name==='correo') return emailOK(v);
+  if(name==='telefono') return phoneOK(v);
+  return v.length>1;
+}
+function updateProgress(){
+  const done = required.filter(fieldValid).length + (politica.checked?1:0);
+  const pct = Math.round((done/(required.length+1))*100);
+  progressBar.style.width = Math.max(10,pct)+'%';
+  submitBtn.disabled = !(required.every(fieldValid) && politica.checked);
+}
+form.addEventListener('input', updateProgress);
+politica.addEventListener('change', updateProgress);
+
+form.addEventListener('submit', async (ev)=>{
+  ev.preventDefault();
+  // Validación visual
+  let ok=true;
+  required.forEach(name=>{
+    const field = form.elements[name].closest('.field');
+    if(!fieldValid(name)){ field.classList.add('invalid'); ok=false; } else field.classList.remove('invalid');
+  });
+  if(!politica.checked) ok=false;
+  if(!ok){ form.querySelector('.invalid input, .invalid select')?.focus(); return; }
+
+  submitBtn.classList.add('loading'); submitBtn.disabled=true; form.classList.add('loading');
+
+  const seg = dwellSeconds();
+  const indic = sel.value;
+  const opt = sel.options[sel.selectedIndex];
+  const tel = form.elements['telefono'].value.trim();
+
+  const payload = {
+    action:'lead',
+    fecha_creacion: new Date().toISOString(),
+    fecha_creacion_local: new Date().toLocaleString('es-CO',{timeZone:'America/Bogota'}),
+    nombres: form.elements['nombres'].value.trim(),
+    apellidos: form.elements['apellidos'].value.trim(),
+    correo: form.elements['correo'].value.trim(),
+    indicativo: indic,
+    pais: opt?opt.dataset.name:'',
+    telefono: tel,
+    telefono_completo: indic+' '+tel,
+    cargo: form.elements['cargo'].value.trim(),
+    empresa: form.elements['empresa'].value.trim(),
+    interes: form.elements['interes'].value.trim(),
+    politica_aceptada: 'Sí',
+    tiempo_en_sitio_seg: seg,
+    tiempo_en_sitio_legible: fmtTime(seg),
+    scroll_max_pct: maxScroll,
+    ...BASE()
+  };
+
+  try{
+    if(CONFIG.DEMO_MODE || !CONFIG.ENDPOINT){
+      console.log('[Stellaris LEAD · DEMO — no se envió a Sheets]', payload);
+      await new Promise(r=>setTimeout(r,900));
+    }else{
+      await fetch(CONFIG.ENDPOINT,{
+        method:'POST',
+        headers:{'Content-Type':'text/plain;charset=utf-8'}, // request simple → sin preflight CORS
+        body: JSON.stringify(payload)
+      });
+    }
+    // Éxito
+    document.getElementById('successName').textContent = payload.nombres || 'tu solicitud está en marcha';
+    form.style.display='none';
+    document.getElementById('success').classList.add('show');
+    exitSent=true; // ya convirtió; evitamos duplicar exit
+  }catch(err){
+    console.error('Error al enviar el lead:', err);
+    submitBtn.classList.remove('loading'); form.classList.remove('loading'); submitBtn.disabled=false;
+    alert('Hubo un problema al enviar tus datos. Escríbenos a hola@stellaris.com.co o inténtalo de nuevo.');
+  }
+});
+
+updateProgress();
+</script>
+
+{{ standard_footer_includes }}
+</body>
+</html>

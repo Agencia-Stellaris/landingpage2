@@ -1,0 +1,287 @@
+/* ---------- Hero ---------- */
+.hero {
+  padding: 150px 0 40px;
+}
+
+.breadcrumbs {
+  margin-bottom: 26px;
+}
+
+.breadcrumbs ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--ff-mono);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
+.breadcrumbs a {
+  color: var(--muted);
+  transition: color 0.15s ease;
+}
+
+.breadcrumbs a:hover {
+  color: var(--pink);
+}
+
+.breadcrumbs [aria-current='page'] {
+  color: var(--pink);
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.lead {
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+  color: var(--muted);
+  max-width: 560px;
+}
+
+.actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 34px;
+  flex-wrap: wrap;
+}
+
+/* Panel de pilares en el hero */
+.pillarStack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pillarCard {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 22px 24px;
+  transition:
+    transform 0.25s,
+    border-color 0.25s;
+}
+
+.pillarCard:hover {
+  transform: translateY(-4px);
+  border-color: rgba(240, 65, 126, 0.4);
+}
+
+.pillarIcon {
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: var(--grad-soft);
+  border: 1px solid var(--line-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.pillarCard h2 {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+.pillarCard p {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* ---------- Intro ---------- */
+.intro {
+  background: linear-gradient(180deg, var(--void), var(--panel) 50%, var(--void));
+}
+
+.introGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 60px;
+  align-items: start;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.introHeading {
+  font-size: clamp(1.8rem, 3.6vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.introBody p {
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+/* ---------- Includes ---------- */
+.includesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.feature {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 26px 24px;
+  transition:
+    transform 0.25s,
+    border-color 0.25s,
+    background 0.25s;
+}
+
+.feature:hover {
+  transform: translateY(-6px);
+  border-color: rgba(240, 65, 126, 0.4);
+  background: var(--panel-2);
+}
+
+.featureTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.featureIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--grad-soft);
+  border: 1px solid var(--line-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.featureTag {
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--pink);
+}
+
+.feature h3 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.feature p {
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+/* ---------- FAQ ---------- */
+.faq {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faqItem {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 4px 24px;
+}
+
+.faqItem summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 20px 0;
+  font-family: var(--ff-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.faqItem summary::-webkit-details-marker {
+  display: none;
+}
+
+.faqItem summary::after {
+  content: '+';
+  font-size: 1.5rem;
+  color: var(--pink);
+  transition: transform 0.2s;
+}
+
+.faqItem[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.faqItem p {
+  color: var(--muted);
+  font-size: 0.97rem;
+  line-height: 1.7;
+  padding-bottom: 22px;
+}
+
+/* ---------- CTA final ---------- */
+.finalCta {
+  text-align: center;
+  background: radial-gradient(120% 90% at 50% 0%, var(--aubergine), var(--void) 70%);
+}
+
+.finalCta h2 {
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  margin-bottom: 16px;
+}
+
+.finalCta p {
+  color: var(--muted);
+  max-width: 520px;
+  margin: 0 auto 30px;
+}
+
+@media (max-width: 960px) {
+  .hero {
+    padding-top: 120px;
+  }
+  .heroGrid,
+  .introGrid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .includesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .includesGrid {
+    grid-template-columns: 1fr;
+  }
+}
