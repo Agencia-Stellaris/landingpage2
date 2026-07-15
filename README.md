@@ -18,8 +18,10 @@ npx vercel --prod
 
 ```
 src/
-├─ pages/             # LandingPage (/) y PrivacyPolicyPage (/politica-de-privacidad, lazy)
+├─ pages/             # LandingPage (/), ServicePage (/servicios/:slug, lazy),
+│                     # PrivacyPolicyPage (/politica-de-privacidad, lazy)
 ├─ components/        # UI por dominio, cada uno con su CSS Module en styles/
+│  ├─ services/       # template genérico de servicio (Hero, Intro, Includes, Faq, Cta)
 │  ├─ ui/             # primitivos reusables (Button, Kicker, Reveal, Brand, SectionHead)
 │  ├─ background/     # Starfield (canvas) + Auras
 │  ├─ layout/         # Header, Footer

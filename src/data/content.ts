@@ -148,10 +148,10 @@ export const footerColumns: FooterColumn[] = [
   {
     title: 'Servicios',
     links: [
-      { label: 'Redes Sociales', href: 'https://www.stellaris.com.co/servicios/redes-sociales', external: true },
-      { label: 'Desarrollo Web', href: 'https://www.stellaris.com.co/servicios/desarrollo-web', external: true },
-      { label: 'WhatsApp Marketing', href: 'https://www.stellaris.com.co/servicios/whatsapp-marketing', external: true },
-      { label: 'Email Marketing', href: 'https://www.stellaris.com.co/servicios/email-marketing', external: true },
+      { label: 'Redes Sociales', href: '/servicios/redes-sociales' },
+      { label: 'Desarrollo Web', href: '/servicios/desarrollo-web' },
+      { label: 'WhatsApp Marketing', href: '/servicios/whatsapp-marketing' },
+      { label: 'Email Marketing', href: '/servicios/email-marketing' },
     ],
   },
   {

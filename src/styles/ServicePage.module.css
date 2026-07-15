@@ -127,6 +127,7 @@
   font-size: clamp(1.8rem, 3.6vw, 2.8rem);
   font-weight: 800;
   line-height: 1.15;
+  margin-top: 18px;
 }
 
 .introBody p {

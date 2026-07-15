@@ -13,6 +13,7 @@ import { useVisitorTracking } from '@/hooks/useVisitorTracking'
 import LandingPage from '@/pages/LandingPage'
 
 const PrivacyPolicyPage = lazy(() => import('@/pages/PrivacyPolicyPage'))
+const ServicePage = lazy(() => import('@/pages/ServicePage'))
 
 export function App() {
   const { progress, isScrolled } = useScrollProgress()
@@ -31,6 +32,7 @@ export function App() {
         <Suspense fallback={null}>
           <Routes>
             <Route path="/" element={<LandingPage />} />
+            <Route path="/servicios/:slug" element={<ServicePage />} />
             <Route path="/politica-de-privacidad" element={<PrivacyPolicyPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

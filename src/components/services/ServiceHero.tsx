@@ -19,7 +19,7 @@ export function ServiceHero({ service }: ServiceHeroProps) {
           <nav aria-label="Migas de pan" className={styles.breadcrumbs}>
             <ol>
               <li>
-                <Link to="/#nosotros">← Servicios</Link>
+                <Link to="/">← Inicio</Link>
               </li>
               <li aria-hidden="true">/</li>
               <li aria-current="page">{service.name}</li>

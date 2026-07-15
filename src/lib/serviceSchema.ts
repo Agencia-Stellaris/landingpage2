@@ -36,8 +36,7 @@ export function buildServiceJsonLd(service: Service): Record<string, unknown>[] 
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${siteConfig.url}/` },
-        { '@type': 'ListItem', position: 2, name: 'Servicios', item: `${siteConfig.url}/#servicios` },
-        { '@type': 'ListItem', position: 3, name: service.schemaName, item: url },
+        { '@type': 'ListItem', position: 2, name: service.schemaName, item: url },
       ],
     },
   ]
